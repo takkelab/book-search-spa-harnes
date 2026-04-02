@@ -1,0 +1,17 @@
+{
+  "name": "book-search-spa",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "frontend",
+    "backend",
+    "shared"
+  ],
+  "scripts": {
+    "dev": "concurrently \"npm run dev --workspace=frontend\" \"npm run dev --workspace=backend\"",
+    "lint": "concurrently \"npm run lint --workspace=frontend\" \"npm run lint --workspace=backend\""
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
